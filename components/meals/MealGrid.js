@@ -6,7 +6,9 @@ const MealGrid = ({ meals }) => {
   return (
     <ul className={classes.meals}>
       {meals.map((meal, index) => (
-        <li key={meal.id}></li>
+        <li key={meal.id}>
+          <MealItem {...meal} />
+        </li>
       ))}
     </ul>
   );
